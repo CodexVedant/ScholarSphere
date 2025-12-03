@@ -1,4 +1,4 @@
-# SMS — Student Management System
+# ScolarSphere — Student Management System
 
 A Laravel-based Student Management System (SMS) for managing students, courses, and related records.
 
